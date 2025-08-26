@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gerador de Links do WhatsApp</title>
+  <meta name="description" content="Gerador de links do WhatsApp." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Gerador de Links do WhatsApp</h1>
+    
+  </header>
+
+  <main class="container">
+    <form id="wa-form" novalidate>
+      <!-- Número -->
+      <div class="field">
+        <label for="phone">Número com DDD (apenas dígitos)</label>
+        <input
+          id="phone"
+          name="phone"
+          type="tel"
+          inputmode="numeric"
+          pattern="[0-9\s\-().]+"
+          placeholder="11999999999"
+          required
+          aria-describedby="phone-help"
+        />
+        <small id="phone-help" class="hint">Exemplo: 11999999999 (sem +55)</small>
+        <p id="phone-error" class="error" role="alert" hidden>Informe um número válido.</p>
+      </div>
+
+      <!-- Mensagem -->
+      <div class="field">
+        <label for="message">Mensagem (opcional)</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          placeholder="Olá! Vi seu anúncio..."
+        ></textarea>
+      </div>
+
+      <!-- Ações -->
+      <div class="actions">
+        <button type="submit" id="btn-generate">Gerar link</button>
+        <button type="button" id="btn-copy" disabled>Copiar</button>
+        <a id="btn-open" class="button" href="#" target="_blank" rel="noopener" aria-disabled="true">Abrir</a>
+        <button type="reset" id="btn-reset" class="secondary">Limpar</button>
+      </div>
+    </form>
+
+    <!-- Resultado -->
+    <section aria-labelledby="result-title" class="result">
+      <h2 id="result-title">Seu link</h2>
+      <div class="output">
+        <input id="result" type="url" readonly placeholder="O link aparecerá aqui..." />
+      </div>
+      <details class="preview">
+        <summary>Prévia do envio</summary>
+        <ul>
+          <li><strong>Destino:</strong> <span id="preview-destination">—</span></li>
+          <li><strong>Mensagem:</strong> <span id="preview-message">—</span></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>Feito com ♥ — Gerador WhatsApp Brasil</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
+

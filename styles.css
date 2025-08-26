@@ -1,0 +1,205 @@
+/* ===== Reset básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-size: 16px;
+  }
+  
+  body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background: #f9f9fb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* ===== Layout ===== */
+  .container {
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  
+  header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+  }
+  
+  header h1 {
+    font-size: 1.8rem;
+    color: #0a7c3a;
+    margin-bottom: 0.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* ===== Form ===== */
+  form {
+    background: rgb(166, 162, 162);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+  }
+  
+  .field {
+    margin-bottom: 1.2rem;
+  }
+  
+  label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+  
+  input, textarea, select {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+    transition: border-color 0.2s;
+  }
+  
+  input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #0a7c3a;
+    box-shadow: 0 0 0 2px rgba(10,124,58,0.2);
+  }
+  
+  .hint {
+    display: block;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 0.2rem;
+  }
+  
+  .error {
+    font-size: 0.85rem;
+    color: #c62828;
+    margin-top: 0.2rem;
+  }
+  
+  /* ===== Botões ===== */
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1rem;
+  }
+  
+  button,
+  .button {
+    appearance: none;
+    border: none;
+    border-radius: 6px;
+    padding: 0.6rem 1.2rem;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.2s;
+  }
+  
+  button:disabled,
+  .button[aria-disabled="true"] {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  #btn-generate {
+    background: #0a7c3a;
+    color: #fff;
+  }
+  
+  #btn-generate:hover:not(:disabled) {
+    background: #08692f;
+  }
+  
+  #btn-copy {
+    background: #0077cc;
+    color: #fff;
+  }
+  
+  #btn-copy:hover:not(:disabled) {
+    background: #005fa3;
+  }
+  
+  #btn-reset {
+    background: #ddd;
+    color: #222;
+  }
+  
+  #btn-reset:hover {
+    background: #ccc;
+  }
+  
+  .button {
+    background: #555;
+    color: #fff;
+  }
+  
+  .button:hover:not([aria-disabled="true"]) {
+    background: #333;
+  }
+  
+  /* ===== Resultado ===== */
+  .result {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+  }
+  
+  .result h2 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color: #0a7c3a;
+  }
+  
+  .output {
+    margin-bottom: 1rem;
+  }
+  
+  .output input {
+    background: #f4f4f4;
+    font-family: monospace;
+    font-size: 0.95rem;
+  }
+  
+  /* ===== FAQ ===== */
+  .faq {
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+  .faq ol {
+    margin: 0.8rem 0 1rem 1.2rem;
+  }
+  
+  .faq code {
+    background: rgb(172, 162, 162);
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+  }
+  
+  /* ===== Footer ===== */
+  .footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: auto;
+    padding: 1rem;
+  }
+  
